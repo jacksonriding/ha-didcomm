@@ -9,7 +9,7 @@ COPY src/ha_didcomm ./ha_didcomm
 
 CMD ["python", "-m", "ha_didcomm.serve"]
 
-FROM ghcr.io/openwallet-foundation/acapy-agent:py3.13-1.7.0@sha256:988f2858867cfdb5b6de45101425be824dde3869f3810567226c8c6fb1b0c6c0 AS addon
+FROM ghcr.io/openwallet-foundation/acapy-agent:py3.13-1.8.0@sha256:6b141bb3de10c4d73bb5f03d2c19320cfc31df5ad5420806d44ceceaf157002f AS addon
 
 USER root
 WORKDIR /app/gateway
